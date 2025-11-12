@@ -25,3 +25,4 @@
 ### Step 4
 
 - Store syrup in an airtight container for up to two weeks.
+- Then slurp it in...
