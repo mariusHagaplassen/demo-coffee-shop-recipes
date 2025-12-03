@@ -33,3 +33,4 @@
 ### Step 6
 
 - Store syrup in an airtight container for up to two weeks.
+- Stirr properly !
